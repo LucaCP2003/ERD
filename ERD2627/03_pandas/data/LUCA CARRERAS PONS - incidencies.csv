@@ -1,0 +1,8 @@
+incidencia_id,tecnic_id,data,tipus,hores,resolta
+201,1,2026-10-10,programari,1.5,True
+202,2,2026-10-11,xarxa,2.0,True
+203,3,2026-10-12,maquinari,,False
+204,1,2026-10-13,programari,3.0,True
+205,7,2026-10-14,xarxa,1.0,False
+205,7,2026-10-14,xarxa,1.0,False
+206,4,data_erronia,programari,2.5,True

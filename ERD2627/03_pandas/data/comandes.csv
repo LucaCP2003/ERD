@@ -1,0 +1,10 @@
+comanda_id,client_id,data,categoria,import,estat
+101,1,2026-10-01,material,35.50,lliurada
+102,2,2026-10-02,llibres,48.00,pendent
+103,1,2026-10-03,llibres,22.75,lliurada
+104,3,2026-10-04,material,,cancel·lada
+105,4,2026-10-05,electronica,120.00,lliurada
+106,8,2026-10-06,material,18.50,pendent
+107,2,2026-10-07,llibres,48.00,pendent
+107,2,2026-10-07,llibres,48.00,pendent
+108,5,data_incorrecta,electronica,89.90,lliurada
